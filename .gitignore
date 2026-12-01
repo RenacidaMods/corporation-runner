@@ -1,0 +1,11 @@
+# Never commit game files or build output
+build/
+vcpkg_installed/
+*.EXE
+*.exe
+*.DAT
+*.DRV
+*.SET
+*.bmp
+*.png
+*.log
