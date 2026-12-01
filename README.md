@@ -111,7 +111,7 @@ Windows, Visual Studio 2022 (its own CMake), 32-bit.
 ## Credits and licences
 
 - Corporation is the work of Core Design, published by Virgin Games (1991). This project is not connected with them. You need your own copy.
-- The runner: RenacidaMods. See `LICENSE.txt`.
+- The runner: RenacidaMods, MIT licence (`LICENSE.txt`). That covers the runner's own source only: not the game, which is not part of this project, and not the two third-party parts below, which keep their own licences.
 - The AdLib sound chip is ymfm by Aaron Giles (BSD 3-clause): `licences/ymfm-LICENSE.txt`.
 - The window, input and sound output are SDL 3 (zlib licence): `licences/SDL3-LICENSE.txt`.
 - `vcruntime140.dll` is Microsoft's Visual C++ runtime, included as Microsoft allows.
